@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+sysinfo_cli/__init__.py
+sysinfo_cli/cli.py
+sysinfo_cli.egg-info/PKG-INFO
+sysinfo_cli.egg-info/SOURCES.txt
+sysinfo_cli.egg-info/dependency_links.txt
+sysinfo_cli.egg-info/entry_points.txt
+sysinfo_cli.egg-info/requires.txt
+sysinfo_cli.egg-info/top_level.txt

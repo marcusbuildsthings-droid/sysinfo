@@ -1,0 +1,2 @@
+[console_scripts]
+sysinfo = sysinfo_cli.cli:cli
